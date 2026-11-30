@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/PuerkitoBio/goquery v1.13.0
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/gin-contrib/pprof v1.5.8
 	github.com/gin-gonic/gin v1.12.0
 	github.com/headzoo/surf v1.0.1
